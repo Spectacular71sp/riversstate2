@@ -1,0 +1,13 @@
+{
+  "name": "rivers-state-portal",
+  "version": "1.0.0",
+  "description": "Official portal of the Rivers State Government",
+  "type": "module",
+  "scripts": {
+    "start": "npx http-server . -p 3000 -g",
+    "dev": "npx http-server . -p 3000 -g"
+  },
+  "keywords": ["government", "portal"],
+  "author": "",
+  "license": "MIT"
+}
